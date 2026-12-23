@@ -1,0 +1,67 @@
+﻿{
+  "build": 3889,
+  "World": {
+    "rva": "0x2503A58",
+    "verified": true
+  },
+  "ViewPort": {
+    "rva": "0x1F6B320",
+    "verified": true
+  },
+  "Camera": {
+    "rva": "0x1F6BF08",
+    "verified": true
+  },
+  "HandleBullet": {
+    "rva": "0x103231A",
+    "verified": true
+  },
+  "ReplayInterface": {
+    "rva": "0x1F6A678",
+    "verified": false
+  },
+  "PedList": {
+    "rva": "0xC8",
+    "verified": true
+  },
+  "PedInterfaceChild": {
+    "rva": "0x18",
+    "verified": true
+  },
+  "ActiveCam": {
+    "rva": "0x2C0",
+    "verified": true
+  },
+  "Health": {
+    "rva": "0x27C",
+    "verified": true
+  },
+  "MaxHealth": {
+    "rva": "0x280",
+    "verified": true
+  },
+  "Armor": {
+    "rva": "0x1508",
+    "verified": true
+  },
+  "ViewMatrix": {
+    "rva": "0x4EC",
+    "verified": true
+  },
+  "NetId": {
+    "rva": "0xE8",
+    "verified": true
+  },
+  "WeaponManager": {
+    "rva": "0x10B8",
+    "verified": true
+  },
+  "PlayerInfo": {
+    "rva": "0x10A8",
+    "verified": true
+  },
+  "Vehicle": {
+    "rva": "0xDD0",
+    "verified": true
+  }
+}
